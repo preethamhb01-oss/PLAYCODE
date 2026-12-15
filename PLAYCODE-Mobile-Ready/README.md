@@ -9,15 +9,13 @@ Developed by Preetham HB.
 - `hub.html` + `hub.js` — Git command learning simulator and public GitHub repository search. Import downloads real text/source files from a public repository into the IDE workspace.
 - `styles.css` — shared dark responsive layout with mobile touch targets, safe-area spacing, and stacked layouts.
 
-## Run locally
+## Run at Netlify 
 
 Serve this folder with a local web server (recommended; some browser APIs are restricted on `file://`):
 
-```bash
-python -m http.server 8000
-```
 
-Open `http://localhost:8000`.
+
+Open `(https://play-code-by-preethamhb.netlify.app)`.
 
 No build step or package installation is required.
 
