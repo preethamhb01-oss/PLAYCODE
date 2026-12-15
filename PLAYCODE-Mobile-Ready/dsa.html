@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="theme-color" content="#07070a" />
+<title>PLAYCODE — 105+ Real-World DSA Debug + Gemini | developed by preetham HB</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <div class="brand-logo">PC</div>
+    <div>
+      <div class="brand-name">PLAY<span>CODE</span></div>
+      <div class="brand-sub">Uncongested Multi-File Practice IDE • Free Guest Access</div>
+    </div>
+    <span class="free-badge">100% FREE • NO LOGIN</span>
+  </div>
+
+  <!-- 3-DOT PAGE ACCESS SWITCHER -->
+  <nav class="three-dots-nav" aria-label="Three Dot Page Navigation">
+    <a href="index.html" class="dot-link " title="Page 1: VS Code IDE & Device File Sync">
+      <span class="dot-circle"></span><span class="dot-label">1. VS Code IDE</span>
+    </a>
+    <a href="dsa.html" class="dot-link active" title="Page 2: 105+ Real-World DSA Debug + Gemini">
+      <span class="dot-circle"></span><span class="dot-label">2. 105+ DSA Debug</span>
+    </a>
+    <a href="hub.html" class="dot-link " title="Page 3: Contribution Hub & Git Terminal">
+      <span class="dot-circle"></span><span class="dot-label">3. Git & Hub</span>
+    </a>
+  </nav>
+</header>
+
+<main class="shell">
+  <div class="toolbar-row">
+    <div>
+      <h1 style="font-size:20px;">105 Engineering DSA Practice Scenarios</h1>
+      <p style="font-size:13px;color:var(--muted);">Practice engineering bug patterns, inspect example fixes, or send a scenario straight into the IDE. Scenarios are educational examples, not real incident reports.</p>
+    </div>
+    <span id="scenario-counter" class="free-badge">105 Scenarios</span>
+  </div>
+
+  <div class="filter-bar">
+    <input id="dsa-q" class="field-input" type="text" placeholder="Search 105+ scenarios (Rate Limiter, LRU, Graph Cycle, DP)..." />
+    <select id="dsa-domain" class="field-input"><option value="ALL">All 10 Engineering Domains</option></select>
+    <select id="dsa-lang" class="field-input">
+      <option value="python">Python 3</option>
+      <option value="cpp">C++</option>
+      <option value="c">C</option>
+      <option value="java">Java</option>
+      <option value="js">JavaScript</option>
+    </select>
+    <select id="dsa-view-mode" class="field-input">
+      <option value="buggy">Buggy Production Code</option>
+      <option value="clean">Verified Clean Fix</option>
+    </select>
+  </div>
+
+  <div class="dsa-grid">
+    <div class="problem-scroll" id="problem-list"></div>
+
+    <section class="card" style="padding:16px;">
+      <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-start;gap:10px;margin-bottom:10px;">
+        <div>
+          <div id="prob-meta" style="font-size:11.5px;color:var(--red);font-weight:800;text-transform:uppercase;"></div>
+          <h2 id="prob-title" style="font-size:17px;margin-top:3px;"></h2>
+        </div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;">
+          <button type="button" class="btn btn-run" id="btn-send-to-ide">Open in Page 1 IDE →</button>
+          <button type="button" class="btn btn-gold" id="btn-gemini-analyze">✦ Debug with Gemini</button>
+        </div>
+      </div>
+
+      <p id="prob-desc" style="font-size:13px;color:var(--muted);margin-bottom:10px;"></p>
+      <div id="prob-alert" style="padding:10px 12px;border-radius:8px;background:rgba(239,35,60,0.12);border:1px solid rgba(239,35,60,0.35);font-size:12.5px;margin-bottom:12px;"></div>
+
+      <pre id="prob-code" style="background:#060609;border:1px solid var(--border);border-radius:10px;padding:14px;font-family:var(--mono);font-size:12.5px;overflow-x:auto;max-height:300px;"></pre>
+
+      <div style="margin-top:14px;padding:14px;border-radius:10px;background:var(--bg-soft);border:1px solid rgba(245,158,11,0.4);">
+        <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px;">
+          <strong style="font-size:13px;color:var(--gold);">✦ Built-in Debugger + Optional Gemini AI</strong>
+          <input id="gem-key" class="field-input" type="password" placeholder="Optional Gemini API key (used only for this request)" style="max-width:290px;" />
+        </div>
+        <pre id="gem-result" style="background:#060609;border:1px solid var(--border);border-radius:8px;padding:12px;font-family:var(--mono);font-size:12px;white-space:pre-wrap;max-height:220px;overflow-y:auto;">Click "✦ Debug with Gemini" to diagnose root cause, complexity, and verified fix.</pre>
+      </div>
+    </section>
+  </div>
+</main>
+
+<div class="floating-dots">
+  <a href="index.html" class="f-dot " aria-label="Page 1"></a>
+  <a href="dsa.html" class="f-dot active" aria-label="Page 2"></a>
+  <a href="hub.html" class="f-dot " aria-label="Page 3"></a>
+  <a href="hub.html" style="font-size:12px;font-weight:800;color:#fff;margin-left:4px;">Next: Git Hub →</a>
+</div>
+<footer class="credit-footer">
+  developed by <strong>preetham HB</strong> • PLAYCODE
+</footer>
+<script src="dsa.js"></script>
+</body>
+</html>
